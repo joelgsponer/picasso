@@ -18,7 +18,7 @@ roche_colors_rgb <- function() {
 #' shades ------------------------------------------------------------------
 #' @export
 roche_shades_red <- function() {
-  tibble(
+  tibble::tibble(
     shade = c(1, .75, .5, .25),
     red = c(226, 231, 236, 245),
     green = c(38, 107, 152, 203),
@@ -31,7 +31,7 @@ roche_shades_red <- function() {
 #' shades ------------------------------------------------------------------
 #' @export
 roche_shades_purple <- function() {
-  tibble(
+  tibble::tibble(
     shade = c(1, .75, .5, .25),
     red = c(123, 148, 176, 211),
     green = c(61, 104, 144, 196),
@@ -57,7 +57,7 @@ convert_to_tibble <- function(d) {
   purrr::map_df(d, function(x) {
     return(x)
   }) %>%
-    mutate(shade = as.numeric(names(d))) %>%
+    dplyr::mutate(shade = as.numeric(names(d))) %>%
     tidyr::gather(key = "key", value = "value", -shade)
 }
 
@@ -65,21 +65,21 @@ convert_to_tibble <- function(d) {
 #' @export
 select_shades <- function(color) {
   switch(color,
-    "red" = convert_to_tibble(roche_shades_red()),
-    "purple" = convert_to_tibble(roche_shades_purple()),
-    "blue" = convert_to_tibble(roche_shades_blue())
+    "red" = picasso::convert_to_tibble(picasso::roche_shades_red()),
+    "purple" = picasso::convert_to_tibble(picasso::roche_shades_purple()),
+    "blue" = picasso::convert_to_tibble(picasso::roche_shades_blue())
   )
 }
 
 #' shades ------------------------------------------------------------------
 #' @export
 roche_lm_shades <- function(color) {
-  if (is.character(color)) d <- select_shades(color)
+  if (is.character(color)) d <- picasso::select_shades(color)
   f <- function(x) lm(value ~ shade, data = x)
 
   d %>%
-    named_group_split(key) %>%
-    map(f)
+    waRRior::named_group_split(key) %>%
+    purrr::map(f)
 }
 
 #' shades ------------------------------------------------------------------
@@ -95,8 +95,8 @@ predict_color <- function(color, shade) {
 #' Convert all colors to RGB -----------------------------------------------
 #' @export
 roche_colors <- function(project_colors = F) {
-  f <- function(x) roche_color(color = x)
-  res <- purrr::map(roche_colors_rgb(), f)
+  f <- function(x) picasso::roche_color(color = x)
+  res <- purrr::map(picasso::roche_colors_rgb(), f)
   if (project_colors) res <- c(list("blue", "red", "black"), res)
   return(res)
 }
@@ -105,9 +105,9 @@ roche_colors <- function(project_colors = F) {
 #' @export
 roche_color <- function(color, alpha = 1) {
   if (is.character(color)) {
-    names_roche_colors <- names(roche_colors_rgb())
+    names_roche_colors <- names(picasso::roche_colors_rgb())
     stopifnot(color %in% names_roche_colors)
-    color <- roche_colors_rgb()[[color]]
+    color <- picasso::roche_colors_rgb()[[color]]
   }
   ggplot2::alpha(do.call("rgb", c(color, list(maxColorValue = 255))), alpha)
 }
@@ -116,11 +116,11 @@ roche_color <- function(color, alpha = 1) {
 #' @export
 roche_palette_shade <- function(color, n, alpha = 1) {
   f_pred <- function(x) {
-    predict_color(color, x)
+    picasso::predict_color(color, x)
   }
 
   f_color <- function(x) {
-    roche_color(x, alpha = alpha)
+    picasso::roche_color(x, alpha = alpha)
   }
   shades <- purrr::accumulate(rep(1 / n, n), sum)
   purrr::map_chr(purrr::map(shades, f_pred), f_color)
@@ -130,13 +130,13 @@ roche_palette_shade <- function(color, n, alpha = 1) {
 #' @export
 roche_palette_alpha <- function(color, n) {
   if (is.character(color)) {
-    names_roche_colors <- names(roche_colors_rgb())
+    names_roche_colors <- names(picasso::roche_colors_rgb())
     stopifnot(color %in% names_roche_colors)
-    color <- roche_colors_rgb()[[color]]
+    color <- picasso::roche_colors_rgb()[[color]]
   }
 
   f <- function(x) {
-    roche_color(color, alpha = x)
+    picasso::roche_color(color, alpha = x)
   }
 
   alphas <- purrr::accumulate(rep(1 / n, n), sum)
