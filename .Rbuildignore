@@ -1,0 +1,5 @@
+^LICENSE\.md$
+.Rhistory
+.Rprofile
+.Renviron
+dev/
