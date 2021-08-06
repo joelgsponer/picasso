@@ -27,7 +27,6 @@ roche_shades_red <- function() {
     tidyr::gather(key = "key", value = "value", -shade)
 }
 
-
 #' shades ------------------------------------------------------------------
 #' @export
 roche_shades_purple <- function() {
