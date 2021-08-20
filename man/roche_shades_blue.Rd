@@ -4,7 +4,7 @@
 \alias{roche_shades_blue}
 \title{shades ------------------------------------------------------------------}
 \usage{
-roche_shades_blue()
+roche_shades_blue(alpha = 1)
 }
 \description{
 shades ------------------------------------------------------------------

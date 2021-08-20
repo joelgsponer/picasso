@@ -2,10 +2,10 @@
 % Please edit documentation in R/roche_colors.R
 \name{roche_colors}
 \alias{roche_colors}
-\title{Convert all colors to RGB -----------------------------------------------}
+\title{Convert all colors to Hex -----------------------------------------------}
 \usage{
-roche_colors(project_colors = F)
+roche_colors(color = NULL)
 }
 \description{
-Convert all colors to RGB -----------------------------------------------
+Convert all colors to Hex -----------------------------------------------
 }
