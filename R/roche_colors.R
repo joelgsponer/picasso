@@ -97,5 +97,11 @@ roche_palette_alpha <- function(color, n) {
 #' Palette
 # @ export
 roche_palette_ramp <- function(color, n) {
-  colorRampPalette(colors = c(color, "white"))(n + 1)[1:n]
+  colorRampPalette(colors = c(picasso::roche_colors(color), "white"))(n + 1)[1:n]
+}
+
+#' Palette
+# @ export
+roche_palette_function <- function(color) {
+  colorRampPalette(colors = c(picasso::roche_colors(color), "white"))
 }
