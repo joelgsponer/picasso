@@ -4,7 +4,7 @@
 \alias{roche_colors}
 \title{Convert all colors to Hex -----------------------------------------------}
 \usage{
-roche_colors(color = NULL)
+roche_colors(color = NULL, alpha = 1)
 }
 \description{
 Convert all colors to Hex -----------------------------------------------

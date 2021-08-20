@@ -1,7 +1,7 @@
 #' Convert all colors to Hex -----------------------------------------------
 #' @export
-roche_colors <- function(color = NULL) {
-  f <- function(x) picasso::roche_color(color = x)
+roche_colors <- function(color = NULL, alpha = 1) {
+  f <- function(x) picasso::roche_color(color = x, alpha = alpha)
   res <- purrr::map_chr(picasso::roche_colors_rgb(), f)
   if (is.null(color)) {
     return(res)
