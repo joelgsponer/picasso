@@ -12,7 +12,7 @@ to_ggiraph <- function(p) {
         opacity = .8,
         css = "color:black;padding:2px;border-radius:2px;font-family:'Lato';margin-left:10px;",
       ),
-      ggiraph::opts_hover(css = "fill:red;stroke:black;cursor:pointer;"),
+      ggiraph::opts_hover(css = "stroke:black;stroke-width:2px; cursor:pointer;"),
       ggiraph::opts_hover_inv(css = "opacity:0.7;"),
       ggiraph::opts_zoom(max = 5)
     )
