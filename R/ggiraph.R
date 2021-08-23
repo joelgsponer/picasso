@@ -1,7 +1,7 @@
 # ===============================================================================
 #' Convert to ggiraph mit default options
 #' @export
-to__ggiraph <- function(p) {
+to_ggiraph <- function(p) {
   ggiraph::girafe(
     ggobj = p,
     width_svg = 10,
