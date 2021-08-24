@@ -16,7 +16,6 @@ Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.1.1
 Imports: 
     dplyr,
-    ggiraph,
     ggplot2,
     magrittr,
     purrr,
@@ -24,5 +23,6 @@ Imports:
     tidyr,
     waRRior
 Suggests: 
+    ggiraph,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
