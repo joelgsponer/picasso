@@ -42,7 +42,7 @@ roche_palette_alpha <- function(color) {
 # Some viridis inspired scales and pallets
 #' Plasma palette
 #' @export
-plasma_palette <- function(alpha) {
+plasma_palette_discrete <- function(alpha) {
   function(n) {
     viridis::viridis(
       option = "plasma",

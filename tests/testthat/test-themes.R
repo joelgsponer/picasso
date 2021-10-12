@@ -76,6 +76,7 @@ test_that("theming works", {
     ggplot2::ggtitle("This is a plot", "Just for testing") +
     picasso::theme_picasso()
 
+
   p <- ggplot2::ggplot(
     data = mtcars,
     ggplot2::aes(
