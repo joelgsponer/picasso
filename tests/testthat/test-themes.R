@@ -8,7 +8,7 @@ test_that("theming works", {
     )
   ) +
     ggplot2::geom_point(pch = 21, color = "grey", size = 3) +
-    picasso::scale_fill_roche() +
+    picasso::roche_scale_fill_discrete() +
     ggplot2::ggtitle("This is a plot", "Just for testing") +
     picasso::theme_dark()
 
@@ -20,7 +20,7 @@ test_that("theming works", {
     )
   ) +
     ggplot2::geom_bar() +
-    picasso::scale_fill_roche() +
+    picasso::roche_scale_fill_discrete() +
     ggplot2::ggtitle("This is a plot", "Just for testing") +
     picasso::theme_dark()
 
@@ -44,7 +44,7 @@ test_that("theming works", {
     )
   ) +
     ggplot2::geom_point(pch = 21, color = "grey", size = 3) +
-    picasso::scale_fill_plasma(alpha = 0.5) +
+    picasso::plasma_scale_fill_discrete(alpha = 0.5) +
     ggplot2::ggtitle("This is a plot", "Just for testing") +
     picasso::theme_dark()
 

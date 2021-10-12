@@ -16,15 +16,17 @@ roche_scale_fill_discrete <- function(alpha = 1, ...) {
 # ===============================================================================
 #' Scale_color_plasma
 #' @export
-scale_color_plasma_discrete <- function(alpha = 1, ...) {
-  ggplot2::discrete_scale("colour", "plasma", picasso::pal_plasma(alpha), ...)
+plasma_scale_color_discrete <- function(alpha = 1, ...) {
+  ggplot2::discrete_scale("colour", "plasma", picasso::plasma_palette_discrete(alpha), ...)
 }
+# ===============================================================================
 #' scale_colour_plasma
 #' @export
-scale_colour_plasma_discrete <- scale_color_plasma_discrete
-
+plasma_scale_colour_discrete <- plasma_scale_color_discrete
+# ===============================================================================
 #' Scale_fill_plasma
 #' @export
-scale_fill_plasma <- function(alpha = 1, ...) {
-  ggplot2::discrete_scale("fill", "plasma", picasso::pal_plasma(alpha), ...)
+plasma_scale_fill_discrete <- function(alpha = 1, ...) {
+  ggplot2::discrete_scale("fill", "plasma", picasso::plasma_palette_discrete(alpha), ...)
 }
+# ===============================================================================
