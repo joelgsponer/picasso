@@ -1,10 +1,4 @@
 # ===============================================================================
-#' Roche manual palette
-#' @export
-roche_palette_discrete <- function(n, alpha) {
-  picasso::roche_palette(alpha)(n)
-}
-# ===============================================================================
 #' Scale_color_roche
 #' @export
 roche_scale_color_discrete <- function(alpha = 1, ...) {
