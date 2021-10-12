@@ -5,6 +5,8 @@ roche_colors <- function(color = NULL, alpha = 1) {
   res <- purrr::map_chr(picasso::roche_colors_rgb(), f)
   if (is.null(color)) {
     return(res)
+  } else if (color == "white") {
+    ggplot2::alpha("#FFFFFF", alpha = alpha)
   } else {
     return(res[[color]])
   }
@@ -76,32 +78,4 @@ roche_color <- function(color, alpha = 1) {
   }
   ggplot2::alpha(do.call("rgb", c(color, list(maxColorValue = 255))), alpha)
 }
-
-#' Alpha palette -----------------------------------------------------------
-#' @export
-roche_palette_alpha <- function(color, n) {
-  if (is.character(color)) {
-    names_roche_colors <- names(picasso::roche_colors_rgb())
-    stopifnot(color %in% names_roche_colors)
-    color <- picasso::roche_colors_rgb()[[color]]
-  }
-
-  f <- function(x) {
-    picasso::roche_color(color, alpha = x)
-  }
-
-  alphas <- purrr::accumulate(rep(1 / n, n), sum)
-  return(rev(purrr::map_chr(alphas, f)))
-}
-
-#' Palette
-# @ export
-roche_palette_ramp <- function(color, n) {
-  colorRampPalette(colors = c(picasso::roche_colors(color), "white"))(n + 1)[1:n]
-}
-
-#' Palette
-# @ export
-roche_palette_function <- function(color) {
-  colorRampPalette(colors = c(picasso::roche_colors(color), "white"))
-}
+# ===============================================================================

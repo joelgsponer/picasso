@@ -1,55 +1,33 @@
 # ===============================================================================
 #' Roche manual palette
 #' @export
-pal_roche <- function(alpha) {
-  picasso::roche_colors(alpha = alpha) %>%
-    unname() %>%
-    scales::manual_pal()
+roche_palette_discrete <- function(n, alpha) {
+  picasso::roche_palette(alpha)(n)
 }
-
-
+# ===============================================================================
 #' Scale_color_roche
 #' @export
-scale_color_roche <- function(alpha = 1, ...) {
-  ggplot2::discrete_scale("colour", "roche", picasso::pal_roche(alpha), ...)
+roche_scale_color_discrete <- function(alpha = 1, ...) {
+  ggplot2::discrete_scale("colour", "roche", picasso::roche_palette_discrete(alpha), ...)
 }
 #' scale_colour_roche
 #' @export
-scale_colour_roche <- scale_color_roche
-
-
+roche_scale_colour_discrete <- roche_scale_color_discrete
+# ===============================================================================
 #' Scale_fill_roche
 #' @export
-scale_fill_roche <- function(alpha = 1, ...) {
-  ggplot2::discrete_scale("fill", "roche", picasso::pal_roche(alpha), ...)
+roche_scale_fill_discrete <- function(alpha = 1, ...) {
+  ggplot2::discrete_scale("fill", "roche", picasso::roche_palette_discrete(alpha), ...)
 }
-
 # ===============================================================================
-# Some viridis inspired scales and pallets
-#' Plasma palette
-#' @export
-pal_plasma <- function(alpha) {
-  function(n) {
-    viridis::viridis(
-      option = "plasma",
-      begin = 0.15,
-      end = 0.8,
-      direction = -1,
-      n = n
-    ) %>%
-      ggplot2::alpha(alpha)
-  }
-}
-
 #' Scale_color_plasma
 #' @export
-scale_color_plasma <- function(alpha = 1, ...) {
+scale_color_plasma_discrete <- function(alpha = 1, ...) {
   ggplot2::discrete_scale("colour", "plasma", picasso::pal_plasma(alpha), ...)
 }
 #' scale_colour_plasma
 #' @export
-scale_colour_plasma <- scale_color_plasma
-
+scale_colour_plasma_discrete <- scale_color_plasma_discrete
 
 #' Scale_fill_plasma
 #' @export

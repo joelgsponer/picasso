@@ -27,6 +27,7 @@ theme_dark <- function() {
     strip.text.y = ggplot2::element_text(color = "white"),
   )
 }
+# ===============================================================================
 #' picasso for ggplot 2
 #'
 #' @return
@@ -52,12 +53,14 @@ theme_picasso <- function() {
     strip.text.y = ggplot2::element_text(color = "#231F20FF"),
   )
 }
+# ===============================================================================
 #' Picasso roche style
 #' @export
 style_roche <- function(p, n.breaks = 10) {
   p +
-    picasso::scale_fill_roche() +
+    picasso::roche_scale_fill_discrete() +
     ggplot2::scale_y_continuous(n.breaks = 20) +
     ggplot2::scale_x_continuous(n.breaks = 20) +
     picasso::theme_picasso()
 }
+# ===============================================================================

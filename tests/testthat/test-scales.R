@@ -1,5 +1,4 @@
 test_that("multiplication works", {
-  pal <- picasso::pal_roche(1)
-  pal(4)
-  picasso::scale_color_roche()
+  colors <- picasso::roche_palette_discrete(5, 1)
+  colors <- barplot(1:length(colors), col = colors)
 })
