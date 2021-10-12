@@ -4,7 +4,7 @@
 \alias{roche_palette_discrete}
 \title{Roche palette}
 \usage{
-roche_palette_discrete(alpha)
+roche_palette_discrete(alpha = 1)
 }
 \description{
 Roche palette

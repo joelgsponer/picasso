@@ -2,7 +2,7 @@
 # ===============================================================================
 #' Roche palette
 #' @export
-roche_palette_discrete <- function(alpha) {
+roche_palette_discrete <- function(alpha = 1) {
   picasso::roche_colors(alpha = alpha) %>%
     unname() %>%
     scales::manual_pal()
@@ -42,7 +42,7 @@ roche_palette_alpha <- function(color) {
 # Some viridis inspired scales and pallets
 #' Plasma palette
 #' @export
-plasma_palette_discrete <- function(alpha) {
+plasma_palette_discrete <- function(alpha = 1) {
   function(n) {
     viridis::viridis(
       option = "plasma",

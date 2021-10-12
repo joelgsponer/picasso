@@ -4,7 +4,7 @@
 \alias{plasma_palette_discrete}
 \title{Plasma palette}
 \usage{
-plasma_palette_discrete(alpha)
+plasma_palette_discrete(alpha = 1)
 }
 \description{
 Plasma palette
