@@ -4,7 +4,7 @@
 \alias{roche_palette_ramp}
 \title{Palette}
 \usage{
-roche_palette_ramp(colors, alpha = 1)
+roche_palette_ramp(colors = c("red", "white", "green"), alpha = 1)
 }
 \description{
 Palette
