@@ -1,4 +1,4 @@
-#' Convert all colors to Hex -----------------------------------------------
+#' Convert all colors to Hex
 #' @export
 roche_colors <- function(color = NULL, alpha = 1) {
   f <- function(x) picasso::roche_color(color = x, alpha = alpha)
