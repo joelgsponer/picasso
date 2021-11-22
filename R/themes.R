@@ -57,8 +57,8 @@ theme_picasso <- function() {
 style_roche <- function(p, n.breaks = 10) {
   p +
     picasso::roche_scale_fill_discrete() +
-    ggplot2::scale_y_continuous(n.breaks = 20) +
-    ggplot2::scale_x_continuous(n.breaks = 20) +
+    ggplot2::scale_y_continuous(n.breaks = n.breaks) +
+    ggplot2::scale_x_continuous(n.breaks = n.breaks) +
     picasso::theme_picasso()
 }
 # ===============================================================================
