@@ -35,7 +35,7 @@ theme_dark <- function() {
 #' @examples
 theme_picasso <- function() {
   ggplot2::theme(
-    text = ggplot2::element_text(colour = "#231F20FF", family = "Lato"),
+    text = ggplot2::element_text(colour = "#231F20FF"),
     plot.title = ggplot2::element_text(size = 20, face = "bold", hjust = 0, vjust = 2),
     plot.subtitle = ggplot2::element_text(size = 14, hjust = 0, vjust = 2),
     panel.background = ggplot2::element_rect(fill = "white"),
