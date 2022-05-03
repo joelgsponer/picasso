@@ -17,9 +17,9 @@ roche_colors <- function(color = NULL, alpha = 1) {
 roche_colors_rgb <- function() {
   res <- list(
     blue = list(red = 51, green = 108, blue = 190),
+    apple = list(red = 238, green = 154, blue = 54),
     green = list(red = 48, green = 167, blue = 106),
     purple = list(red = 124, green = 64, blue = 157),
-    apple = list(red = 238, green = 154, blue = 54),
     red = list(red = 226, green = 38, blue = 70),
     yellow = list(red = 245, green = 200, blue = 0),
     violet = list(red = 109, green = 74, blue = 164),
