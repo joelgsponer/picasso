@@ -11,7 +11,6 @@ roche_colors <- function(color = NULL, alpha = 1) {
     return(res[[color]])
   }
 }
-
 #' Roche color definitions -------------------------------------------------
 #' @export
 roche_colors_rgb <- function() {

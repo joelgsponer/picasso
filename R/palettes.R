@@ -9,7 +9,7 @@ roche_palette_discrete <- function(alpha = 1) {
 }
 # ===============================================================================
 #' Palette
-# @ export
+# @export
 roche_palette_ramp <- function(colors = c("red", "white", "green"), alpha = 1) {
   colors <- purrr::map_chr(colors, ~ picasso::roche_colors(.x, alpha))
   # if only one color is given return a palette approaching white
