@@ -62,3 +62,25 @@ style_roche <- function(p, n.breaks = 10) {
     picasso::theme_picasso()
 }
 # ===============================================================================
+# =================================================
+#' @title
+#' MISSING_TITLE
+#' @description
+#' @detail
+#' @param
+#' @return
+#' @export
+theme_void <- function() {
+  ggplot2::theme(
+    plot.margin = ggplot2::margin(0, 0, 0, 0, "cm"),
+    panel.spacing = grid::unit(0, "cm"),
+    legend.position = "none",
+    panel.background = ggplot2::element_rect(fill = "transparent"), # transparent panel bg
+    plot.background = ggplot2::element_rect(fill = "transparent", color = NA), # transparent plot bg
+    panel.grid.major = ggplot2::element_blank(), # remove major gridlines
+    panel.grid.minor = ggplot2::element_blank(), # remove minor gridlines
+    legend.background = ggplot2::element_rect(fill = "transparent"), # transparent legend bg
+    legend.box.background = ggplot2::element_rect(fill = "transparent") # transparent legen
+  )
+}
+# =================================================
