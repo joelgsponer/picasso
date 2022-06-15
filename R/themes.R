@@ -84,3 +84,59 @@ theme_void <- function() {
   )
 }
 # =================================================
+#' @title
+#' MISSING_TITLE
+#' @description
+#' @detail
+#' @param
+#' @return
+#' @export
+hide_title <- function() {
+  ggplot2::theme(
+    plot.title = ggplot2::element_blank()
+  )
+}
+# =================================================
+#' @title
+#' MISSING_TITLE
+#' @description
+#' @detail
+#' @param
+#' @return
+#' @export
+hide_legend <- function() {
+  ggplot2::theme(
+    legend.position = "none"
+  )
+}
+# ===============================================================================
+#' @title
+#' MISSING_TITLE
+#' @description
+#' @detail
+#' @param
+#' @return
+#' @export
+hide_y_axis <- function() {
+  ggplot2::theme(
+    axis.text.y = ggplot2::element_blank(),
+    axis.ticks.y = ggplot2::element_blank(),
+    axis.title.y = ggplot2::element_blank()
+  )
+}
+# =================================================
+#' @title
+#' MISSING_TITLE
+#' @description
+#' @detail
+#' @param
+#' @return
+#' @export
+hide_x_axis <- function() {
+  ggplot2::theme(
+    axis.text.x = ggplot2::element_blank(),
+    axis.ticks.x = ggplot2::element_blank(),
+    axis.title.x = ggplot2::element_blank()
+  )
+}
+# =================================================

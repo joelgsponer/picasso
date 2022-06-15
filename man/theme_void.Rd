@@ -6,9 +6,6 @@
 \usage{
 theme_void()
 }
-\value{
-
-}
 \description{
 MISSING_TITLE
 }

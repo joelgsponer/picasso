@@ -6,9 +6,6 @@
 \usage{
 random_colors(n, seed = sample(1:999, 1))
 }
-\value{
-
-}
 \description{
 MISSING_TITLE
 }

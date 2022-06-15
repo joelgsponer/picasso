@@ -6,9 +6,6 @@
 \usage{
 theme_picasso()
 }
-\value{
-
-}
 \description{
 picasso for ggplot 2
 }

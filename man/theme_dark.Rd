@@ -6,9 +6,6 @@
 \usage{
 theme_dark()
 }
-\value{
-
-}
 \description{
 Dark theme for ggplot 2
 }
