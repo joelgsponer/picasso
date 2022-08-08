@@ -55,3 +55,11 @@ plasma_palette_discrete <- function(alpha = 1) {
   }
 }
 # ===============================================================================
+#' Roche palette
+#' @export
+palette_discrete_wong <- function(alpha = 1, add_black = FALSE) {
+  picasso::colors_wong(alpha = alpha, add_black = add_black) %>%
+    unname() %>%
+    scales::manual_pal()
+}
+# ===============================================================================
