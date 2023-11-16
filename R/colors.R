@@ -30,7 +30,7 @@ colors_wong <- function(color = NULL, alpha = 1, add_black = TRUE) {
     yellow = rgb(240, 228, 66, maxColorValue = 255),
     blue = rgb(0, 114, 178, maxColorValue = 255),
     red = rgb(213, 94, 0, maxColorValue = 255),
-    pink = rgb(204, 121, 16, maxColorValue = 255)
+    pink = rgb(204, 121, 167, maxColorValue = 255)
   )
   if (!add_black) {
     colors <- colors[2:length(colors)]
